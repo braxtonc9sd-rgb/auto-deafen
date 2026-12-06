@@ -1,0 +1,4 @@
+__pycache__/
+vosk-model-*/
+*.zip
+setup_log.txt
